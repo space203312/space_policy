@@ -31,7 +31,7 @@
 결제 기능을 추가하는 등 정보 처리 방식이 바뀌면, 바뀌기 전에 이 방침을 고치고 앱 스토어 페이지에 알립니다.
 
 ## 7. 문의
-https://github.com/space203312-create/space_policy/issues
+https://github.com/space203312/space_policy/issues
 
 ---
 
@@ -56,4 +56,4 @@ Thinking Island ("the app") does not collect personal information itself. When y
 4. **Users under 14:** the app is intended for ages 13 and up. The developer collects no personal information from users of any age, and ads are requested only as non-personalized ads without the advertising ID.
 5. **Third parties:** apart from Google AdMob as described in section 3, no personal information is shared with or entrusted to third parties.
 6. **Changes:** if data handling changes (for example, if in-app purchases are added), this policy will be updated before the change and announced on the store page.
-7. **Contact:** https://github.com/space203312-create/space_policy/issues
+7. **Contact:** https://github.com/space203312/space_policy/issues
